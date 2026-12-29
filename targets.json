@@ -1,0 +1,9 @@
+{
+  "_how_this_works": [
+    "Optional strength targets, matched to exercises by name (the name must be the same as in the program file).",
+    "solid and strong are ratios of bodyweight (lb); start is the current weight in lb.",
+    "Example: { \"name\": \"Goblet Squat\", \"solid\": 0.3, \"strong\": 0.45, \"load\": \"One dumbbell\", \"confidence\": \"Guessing\", \"start\": 40 }"
+  ],
+  "bodyweight": 0,
+  "targets": []
+}

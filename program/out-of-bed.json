@@ -1,0 +1,43 @@
+{
+  "program": "5-Minute Out-of-Bed Routine",
+  "schedule": ["On Waking"],
+  "focus": "Move slowly and stay well short of a hard stretch",
+  "exercises": [
+    {
+      "name": "Ankle Pumps",
+      "time_block": "Minutes 0:00 – 0:30",
+      "execution": "Lying down, 20 reps. Point the toes away, then pull them toward you.",
+      "benefit": "Backs are often stiffest first thing, so start with the gentlest move."
+    },
+    {
+      "name": "Single Knee to Chest",
+      "time_block": "Minutes 0:30 – 1:15",
+      "execution": "On your back, draw one knee toward the chest. 3 slow breaths each side."
+    },
+    {
+      "name": "Knees Side to Side",
+      "time_block": "Minutes 1:15 – 2:00",
+      "execution": "Feet on the bed. Let both knees drift slowly left, then right. 10 each way."
+    },
+    {
+      "name": "Glute Bridge",
+      "time_block": "Minutes 2:00 – 2:45",
+      "execution": "Feet flat, squeeze the glutes and lift the hips. 10 reps, 2-second pause at the top."
+    },
+    {
+      "name": "Hands-Free Sit-to-Stand",
+      "time_block": "Minutes 2:45 – 3:30",
+      "execution": "Sit on the edge of the bed and stand up without using your hands. 10 reps."
+    },
+    {
+      "name": "Standing Calf Raise",
+      "time_block": "Minutes 3:30 – 4:15",
+      "execution": "Hand on the wall. 15 reps."
+    },
+    {
+      "name": "Standing Chest Rotation",
+      "time_block": "Minutes 4:15 – 5:00",
+      "execution": "Arms crossed on the chest, hips facing forward. Turn the upper body 8 each way."
+    }
+  ]
+}

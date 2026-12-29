@@ -1,0 +1,152 @@
+{
+  "program": "Travel-Proof Training Program",
+  "focus": "3 strength days, 2 cardio days, optional arms. Built around the golf swing",
+  "recovery_rule": "2–3 reps left",
+  "day_rotation": [1, 1, 2, 3, 4, 5, 6],
+  "warmup": {
+    "title": "6-Min Warm-Up",
+    "items": [
+      { "name": "Bike or Treadmill", "detail": "3 minutes, easy pace." },
+      { "name": "Bodyweight Squats", "detail": "10 reps. Sit back and down, heels flat." },
+      { "name": "Glute Bridges", "detail": "10 reps. Squeeze the glutes, pause at the top." },
+      { "name": "Light Band Pull-Aparts", "detail": "10 reps. Arms below shoulder height, squeeze the shoulder blades." },
+      { "name": "Upper-Back Rotations", "detail": "6 each side." }
+    ]
+  },
+  "recovery": [
+    { "icon": "🌅", "title": "Out-of-Bed", "color": "volt", "desc": "5 minutes every morning. Move slowly, well short of a hard stretch." },
+    { "icon": "🧘", "title": "Daily Stretch", "color": "blue", "desc": "15 min, after the gym or in the evening. Skip its squats and push-ups on strength days." },
+    { "icon": "⛳", "title": "Before a Round", "color": "amber", "desc": "The day before an important round: cardio or stretching only." },
+    { "icon": "🎒", "title": "Travel Kit", "color": "pink", "desc": "Light and medium band with a door anchor. Bands replace cables in a dumbbell-only gym." }
+  ],
+  "tips": [
+    "Rest day: easy walk or golf. The day before an important round, keep it to cardio or stretching.",
+    "Effort by week: stop with 3 good reps left in week 1, 2–3 in week 2, 2 in week 3. Week 4 is light: week 2 weights, one fewer set per exercise.",
+    "Travel moved things around? Keep the order and leave a day between strength sessions. Short on time: drop arms first, then one cardio day.",
+    "Add weight when every set reaches the top of the rep range: 5–10 lb for legs, the smallest jump for presses and rows. New block: start from your week 3 weights.",
+    "Arms are optional. Missed a session? Do it next and carry on in order. Never double up.",
+    "Keep speed work light. Every rep should be fast, so end the set when you slow down. Shoulder care: raise reps to 12 first, then add 1 lb or a stronger band.",
+    "Only 30 minutes? Warm-up, first lift, pair A, shoulder care. Red-eye or poor sleep: out-of-bed and stretch routines plus an easy walk, lift tomorrow."
+  ],
+  "days": [
+    {
+      "day_number": 1,
+      "title": "Squat & Push",
+      "pill": "Strength",
+      "targets": ["Quads", "Chest", "Rotator Cuff", "Core"],
+      "intro": "Strength 1, 60 minutes. Stop any lift that causes shoulder pain.",
+      "exercises": [
+        { "name": "Squat Jump", "sets": 3, "reps": "4", "rest": 60, "log_weight": false, "notes": "Speed. Quarter-squat dip, jump, land soft, reset each rep. Easier option: fast sit-to-stand from a bench." },
+        { "name": "Goblet Squat", "sets": 3, "reps": "6–8", "rest": 120, "notes": "Dumbbell upright at the chest, chest tall, heels flat. Full gym: leg press or safety-bar squat." },
+        { "name": "Incline DB Press (Palms Facing)", "sets": 3, "reps": "8–10", "rest": 0, "notes": "Pair A. Low incline. Elbows about 45° from the ribs, stop when they reach bench level." },
+        { "name": "Single-Leg Extension", "sets": 3, "reps": "10–12/leg", "rest": 60, "notes": "Knee in line with the pivot. Pause at the top, 3s down. Dumbbell-only gym: step-ups." },
+        { "name": "Half-Kneeling 1-Arm Cable Press", "sets": 3, "reps": "10/side", "rest": 0, "notes": "Pair B. Kneel on the pressing-side knee, facing away. Press at chest height without twisting." },
+        { "name": "DB Reverse Lunge", "sets": 3, "reps": "8/leg", "rest": 60, "notes": "Step back, back knee nearly touches, drive up through the front heel." },
+        { "name": "Scapula Setting", "sets": 1, "reps": "10", "rest": 30, "log_weight": false, "notes": "Shoulder care. Draw the shoulder blades gently back and down. Hold 10s, neck relaxed." },
+        { "name": "External Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Elbow bent 90° and tucked. Rotate the hand away from the belly, slowly." },
+        { "name": "Internal Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Same position, facing the other way. Rotate the hand toward the belly." },
+        { "name": "Bent-Over Side Raise (Thumbs Out)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. 1–5 lb. Hinge forward, arm hanging. Raise no higher than the shoulder, lower with control." },
+        { "name": "Pallof Press (Cable)", "sets": 3, "reps": "10/side", "rest": 45, "notes": "Side-on to the cable, hands at the chest. Press straight out and don't let it turn you." },
+        { "name": "Dead Bug", "sets": 3, "reps": "8/side", "rest": 45, "log_weight": false, "notes": "Arms up, knees over hips. Lower the opposite arm and leg, lower back flat." }
+      ]
+    },
+    {
+      "day_number": 2,
+      "title": "12-3-30 Walk",
+      "pill": "Cardio",
+      "targets": ["Aerobic Base", "Calves", "Glutes"],
+      "intro": "Cardio 1, 30 minutes. Log your speed and minutes each week.",
+      "exercises": [
+        { "name": "12-3-30 Incline Walk", "sets": 1, "reps": "30 min", "rest": 60, "log_weight": false, "notes": "12% incline, 3 mph, hands off the rails. When it feels easy, go to 3.2 mph before adding time." }
+      ]
+    },
+    {
+      "day_number": 3,
+      "title": "Hinge & Pull",
+      "pill": "Strength",
+      "targets": ["Hamstrings", "Glutes", "Back", "Rotator Cuff", "Core"],
+      "intro": "Strength 2, 60 minutes. Stop any lift that causes shoulder pain.",
+      "exercises": [
+        { "name": "Fast Cable Rotation", "sets": 3, "reps": "5/side", "rest": 60, "notes": "Speed. Light, cable at chest height, arms long. Hips first, then chest, quickly. Return slowly." },
+        { "name": "DB Romanian Deadlift", "sets": 3, "reps": "6–8", "rest": 120, "notes": "Soft knees, hips back, weights close, back flat. Squeeze the glutes to stand. Full gym: trap-bar deadlift." },
+        { "name": "One-Arm DB Row", "sets": 3, "reps": "8–10/side", "rest": 0, "notes": "Pair A. One hand on the bench, back flat. Pull the elbow toward the hip, no shrug." },
+        { "name": "Single-Leg Curl", "sets": 3, "reps": "10–12/leg", "rest": 60, "notes": "Hips still on the pad. Pause, 3s down. Dumbbell-only gym: slow sliding leg curls on a towel." },
+        { "name": "Cable Pulldown (Palms Facing)", "sets": 3, "reps": "10", "rest": 0, "notes": "Pair B. To the front. Pull to the upper chest, elbows down and slightly forward. Don't hang at the top." },
+        { "name": "Hip Thrust (Back on Bench)", "sets": 3, "reps": "10", "rest": 60, "notes": "Shoulder blades on the bench, dumbbell across the hips. Drive up until level, ribs down." },
+        { "name": "Scapula Setting", "sets": 1, "reps": "10", "rest": 30, "log_weight": false, "notes": "Shoulder care. Draw the shoulder blades gently back and down. Hold 10s, neck relaxed." },
+        { "name": "External Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Elbow bent 90° and tucked. Rotate the hand away from the belly, slowly." },
+        { "name": "Internal Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Same position, facing the other way. Rotate the hand toward the belly." },
+        { "name": "Bent-Over Side Raise (Thumbs Out)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. 1–5 lb. Hinge forward, arm hanging. Raise no higher than the shoulder, lower with control." },
+        { "name": "Side Plank (Forearm)", "sets": 3, "reps": "30s/side", "rest": 45, "log_weight": false, "notes": "Elbow under the shoulder, hips high. Bend the knees, or stop, if the shoulder hurts." },
+        { "name": "One-Sided DB Carry", "sets": 3, "reps": "30s/side", "rest": 45, "notes": "One heavy dumbbell at your side. Walk tall without leaning." }
+      ]
+    },
+    {
+      "day_number": 4,
+      "title": "Arms",
+      "pill": "Optional",
+      "targets": ["Biceps", "Triceps", "Forearms", "Grip"],
+      "intro": "Optional, 35 minutes. First thing to drop when time is short. Stop any curl that causes shoulder or elbow pain.",
+      "exercises": [
+        { "name": "Hammer Curl", "sets": 3, "reps": "10", "rest": 0, "notes": "Pair A. Palms facing each other, elbows still, no swinging." },
+        { "name": "Cable Rope Pushdown", "sets": 3, "reps": "10–12", "rest": 60, "notes": "Elbows pinned to your sides. Push down and spread the rope at the bottom." },
+        { "name": "Cable Curl", "sets": 3, "reps": "10–12", "rest": 0, "notes": "Pair B. Stand tall, elbows at your sides. Lower for 3 seconds." },
+        { "name": "Lying DB Triceps Extension", "sets": 3, "reps": "10", "rest": 60, "notes": "Flat bench, arms up, palms facing. Bend only the elbows to lower beside the ears." },
+        { "name": "Wrist Curl + Reverse Wrist Curl", "sets": 2, "reps": "12 of each", "rest": 45, "notes": "Pair C. Forearm on the thigh. Curl palm up, then repeat palm down with less weight." },
+        { "name": "Heavy DB Hold", "sets": 3, "reps": "30s", "rest": 60, "notes": "Grip. Stand tall, heavy dumbbells at your sides, shoulders down." }
+      ]
+    },
+    {
+      "day_number": 5,
+      "title": "Single-Leg Push-Pull",
+      "pill": "Strength",
+      "targets": ["Legs", "Chest", "Back", "Rotator Cuff", "Core"],
+      "intro": "Strength 3, 60 minutes. Stop any lift that causes shoulder pain.",
+      "exercises": [
+        { "name": "Side-to-Side Bound", "sets": 3, "reps": "4/side", "rest": 60, "log_weight": false, "notes": "Speed. Push off one leg, land on the other, stick the landing for 2s." },
+        { "name": "Split Squat", "sets": 3, "reps": "6–8/leg", "rest": 120, "notes": "Back foot on the floor or a bench. Long stance, drop straight down, weight on the front foot." },
+        { "name": "Flat DB Press (Palms Facing)", "sets": 3, "reps": "8", "rest": 0, "notes": "Pair A. Elbows about 45° from the ribs. Stop when they reach bench level." },
+        { "name": "Side Lunge (One Dumbbell)", "sets": 3, "reps": "8/side", "rest": 60, "notes": "Step wide and sit into that hip. Other leg straight, both feet flat." },
+        { "name": "Chest-Supported Row (Incline)", "sets": 3, "reps": "10", "rest": 0, "notes": "Pair B. Face down on a low incline bench. Pull the elbows back, squeeze the shoulder blades." },
+        { "name": "Single-Leg Standing Calf Raise", "sets": 3, "reps": "12/leg", "rest": 60, "notes": "Hold something for balance. Rise fully, pause, 3s down." },
+        { "name": "Scapula Setting", "sets": 1, "reps": "10", "rest": 30, "log_weight": false, "notes": "Shoulder care. Draw the shoulder blades gently back and down. Hold 10s, neck relaxed." },
+        { "name": "External Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Elbow bent 90° and tucked. Rotate the hand away from the belly, slowly." },
+        { "name": "Internal Rotation (Elbow at Side)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. Light band or cable. Same position, facing the other way. Rotate the hand toward the belly." },
+        { "name": "Bent-Over Side Raise (Thumbs Out)", "sets": 2, "reps": "8–12", "rest": 45, "notes": "Shoulder care. 1–5 lb. Hinge forward, arm hanging. Raise no higher than the shoulder, lower with control." },
+        { "name": "Cable Chop (Chest to Hip)", "sets": 3, "reps": "8/side", "rest": 45, "notes": "Cable at chest height, not overhead. Pull across to the far hip, hips and chest turning together." },
+        { "name": "Bird Dog (3s Hold)", "sets": 3, "reps": "6/side", "rest": 45, "log_weight": false, "notes": "Hands and knees. Reach the opposite arm and leg, hold 3s, hips level." }
+      ]
+    },
+    {
+      "day_number": 6,
+      "title": "Treadmill Intervals",
+      "pill": "Intervals",
+      "targets": ["Conditioning", "Calves", "Hamstrings"],
+      "intro": "Cardio 2, 25 minutes. Add one round every second week, up to 8. Stop and get medical help for chest pain or pressure, faintness or unusual breathlessness.",
+      "exercises": [
+        { "name": "Treadmill Intervals", "sets": 6, "reps": "60s hard", "rest": 90, "lead_in": 360, "lead_out": 240, "log_weight": false, "finisher": true, "notes": "6 min easy walk building to brisk. Then 6 rounds: 60s fast uphill at 6–10%, effort 8/10, 90s flat at 2.5–3 mph. End with 4 min easy." }
+      ]
+    },
+    {
+      "day_number": 7,
+      "title": "No-Gym Session",
+      "pill": "Travel",
+      "targets": ["Legs", "Push", "Shoulders", "Core"],
+      "intro": "Bodyweight, 40 minutes. Replaces any strength day. Warm up as usual. To make it harder, slow the lowering to 5 seconds before adding reps.",
+      "exercises": [
+        { "name": "Squat Jump", "sets": 3, "reps": "4", "rest": 60, "log_weight": false, "notes": "Speed. Or fast sit-to-stand. Reset before each rep." },
+        { "name": "Split Squat (3s Down)", "sets": 3, "reps": "10/leg", "rest": 0, "log_weight": false, "notes": "Pair A. Long stance, drop straight down, weight on the front foot." },
+        { "name": "Push-Up", "sets": 3, "reps": "8–15", "rest": 60, "log_weight": false, "notes": "Elbows about 45°, body in one line. Raise the hands onto a bench to make it easier." },
+        { "name": "Single-Leg Hip Bridge", "sets": 3, "reps": "10/leg", "rest": 0, "log_weight": false, "notes": "Pair B. One foot down. Drive through the heel, hips level." },
+        { "name": "Face-Down W Raise", "sets": 3, "reps": "10, 2s hold", "rest": 60, "log_weight": false, "notes": "No weight. Elbows bent in a W. Lift slightly, squeeze the shoulder blades." },
+        { "name": "Side Lunge", "sets": 3, "reps": "10/side", "rest": 0, "log_weight": false, "notes": "Pair C. Step wide and sit into that hip. Other leg straight, both feet flat." },
+        { "name": "Single-Leg Calf Raise", "sets": 3, "reps": "15/leg", "rest": 60, "log_weight": false, "notes": "Hold something for balance. Rise fully, pause, 3s down." },
+        { "name": "Dead Bug", "sets": 3, "reps": "8/side", "rest": 45, "log_weight": false, "notes": "Arms up, knees over hips. Lower the opposite arm and leg, lower back flat." },
+        { "name": "Side Plank", "sets": 3, "reps": "30s/side", "rest": 45, "log_weight": false, "notes": "Elbow under the shoulder, hips high. Bend the knees, or stop, if the shoulder hurts." },
+        { "name": "Scapula Setting", "sets": 1, "reps": "10", "rest": 30, "log_weight": false, "notes": "Shoulder care. Draw the shoulder blades gently back and down. Hold 10s, neck relaxed." },
+        { "name": "Wall Press: Back of Hand", "sets": 1, "reps": "5 × 10s hold", "rest": 30, "log_weight": false, "notes": "Shoulder care without a band. Elbow at your side, press the back of the hand gently into a wall." },
+        { "name": "Door-Frame Press: Palm", "sets": 1, "reps": "5 × 10s hold", "rest": 30, "log_weight": false, "notes": "Shoulder care without a band. Elbow at your side, press the palm gently into a door frame." }
+      ]
+    }
+  ]
+}

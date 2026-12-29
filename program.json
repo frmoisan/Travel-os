@@ -1,0 +1,5 @@
+[
+  { "file": "travel-proof.json", "label": "Travel-Proof Training" },
+  { "file": "daily-stretch.json", "label": "Daily Stretch · 15 min" },
+  { "file": "out-of-bed.json", "label": "Out-of-Bed · 5 min" }
+]
